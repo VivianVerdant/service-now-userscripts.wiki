@@ -1,8 +1,7 @@
 # Overview of available scripts
 
-### [Install](https://github.com/VivianVerdant/service-now-userscripts/raw/main/Better_Incident_Page.user.js)
-
 ## Better Incident Page
+### [Install](https://github.com/VivianVerdant/service-now-userscripts/raw/main/Better_Incident_Page.user.js)
 Loads on both the Create a New Incident page and Incident viewing pages.
 * Added keyboard shortcut ctrl+s to save
 * Added keyboard shortcut ctrl+d to resolve
