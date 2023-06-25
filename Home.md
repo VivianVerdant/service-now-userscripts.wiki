@@ -1,5 +1,7 @@
 # Overview of available scripts
 
+### [Install](https://github.com/VivianVerdant/service-now-userscripts/raw/main/Better_Incident_Page.user.js)
+
 ## Better Incident Page
 Loads on both the Create a New Incident page and Incident viewing pages.
 * Added keyboard shortcut ctrl+s to save
@@ -12,5 +14,3 @@ Loads on both the Create a New Incident page and Incident viewing pages.
 * Adds a field message under the currently assigned KB field with it's short description so you know what KB it actually is
 * Adds ability to dismiss field messages by clicking on them
 * Adds user definable colors for Background, Primary Text, and Required fields (more to be added later)
-
-### [Install](https://github.com/VivianVerdant/service-now-userscripts/raw/main/Better_Incident_Page.user.js)
