@@ -13,3 +13,5 @@ Loads on both the Create a New Incident page and Incident viewing pages.
 * Adds a field message under the currently assigned KB field with it's short description so you know what KB it actually is
 * Adds ability to dismiss field messages by clicking on them
 * Adds user definable colors for Background, Primary Text, and Required fields (more to be added later)
+
+[Additional Documentation](https://github.com/VivianVerdant/service-now-userscripts/wiki/Better-Incident-Page)
