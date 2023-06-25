@@ -1,6 +1,6 @@
-## Overview of available scripts
+# Overview of available scripts
 
-# Better Incident Page
+## Better Incident Page
 Loads on both the Create a New Incident page and Incident viewing pages.
 * Added keyboard shortcut ctrl+s to save
 * Added keyboard shortcut ctrl+d to resolve
@@ -13,4 +13,4 @@ Loads on both the Create a New Incident page and Incident viewing pages.
 * Adds ability to dismiss field messages by clicking on them
 * Adds user definable colors for Background, Primary Text, and Required fields (more to be added later)
 
-## [Install](https://github.com/VivianVerdant/service-now-userscripts/raw/main/Better_Incident_Page.user.js)
+### [Install](https://github.com/VivianVerdant/service-now-userscripts/raw/main/Better_Incident_Page.user.js)
