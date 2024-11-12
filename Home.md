@@ -1,5 +1,3 @@
-# Overview of available scripts
-
 ## Better Incident Page
 ### [Install](https://github.com/VivianVerdant/service-now-userscripts/raw/main/Better_Incident_Page.user.js)
 Loads on both the Create a New Incident page and Incident viewing pages.
