@@ -13,5 +13,7 @@ Loads on both the Create a New Incident page and Incident viewing pages.
 * Adds a field message under the currently assigned KB field with it's short description so you know what KB it actually is
 * Adds ability to dismiss field messages by clicking on them
 * Adds user definable colors for Background, Primary Text, and Required fields (more to be added later)
+* Adds Permalink button that copies a direct link to page along with company domain and short description to your clipboard
+* Adds local time to phone field based off area code or country code
 
 [Additional Documentation](https://github.com/VivianVerdant/service-now-userscripts/wiki/Better-Incident-Page)
