@@ -40,3 +40,28 @@ Supports embedded JavaScript and CSS, so you can add functionality on top of jus
 >SD Phone: \<span class="notebtn" onclick="navigator.clipboard.writeText(this.innerHTML);"\>657-555-1234\</span\>\<br/\>  
 >Outside Helpdesk: \<span class="notebtn" onclick="navigator.clipboard.writeText(this.innerHTML);"\>1-888-555-1234\</span\>\<br/\>  
 >Mobile Helpdesk: \<span class="notebtn" onclick="navigator.clipboard.writeText(this.innerHTML);"\>1-800-555-1234\</span\>\<br/\>
+
+### Insert text node
+
+You can create a button to insert dynamic text into either the work notes or comment fields.
+
+Example:  
+><text-insert  
+>target="comments"  
+>text="Hi ${userFN}  
+>Please give us a call at XXX-XXX-XXXX so we can help you troubleshoot.  
+>The service desk is open 24/7 and this will be the fastest resolution to your issue.  
+>If you do not need any further assistance, please respond to my email stating that your issue has been resolved.  
+>  
+>Thanks,  
+>${analyst}  
+>${company} IT Service Desk">Button Label\</text-insert>  
+
+the 'target' attribute can be either 'comments' or 'worknotes'
+
+the dynamic variables are inserted with ${variable} and the currently supported variables include
+- analyst: Your full name  
+- incident: The INC number  
+- company: The name of the company  
+- userFN: The first name of the affected user  
+- companyPN: The service desk phone number  
