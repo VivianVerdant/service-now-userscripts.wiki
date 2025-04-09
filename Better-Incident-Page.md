@@ -61,7 +61,9 @@ the 'target' attribute can be either 'comments' or 'worknotes'
 
 the dynamic variables are inserted with ${variable} and the currently supported variables include
 - analyst: Your full name  
+- analystFN: Your first name  
 - incident: The INC number  
+- shortdesc: The short description  
 - company: The name of the company  
 - userFN: The first name of the affected user  
 - companyPN: The service desk phone number  
