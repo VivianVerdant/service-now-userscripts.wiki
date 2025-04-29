@@ -4,6 +4,19 @@
 Install the script with the following link:  
 https://github.com/VivianVerdant/service-now-userscripts/raw/refs/heads/main/max_timer_alerts.user.js
 
+## Features
+
+### No auto resizing
+This script disables Max's auto resizing module that prevents it from going under a certain width and height.  
+The app works just fine at lower sizes, so I have no idea why they have this annoying "feature."
+
+### Larger Skill dropdown
+The dropdown for selecting outbound skills when making a call is laughably tiny, I made it much bigger.
+
+### Chat inbox alerts
+The default notification for telling you about an incoming support chat in Nice is just a single digit changing.  
+I made it both flash the inbox and sound an audible alert.
+
 ## Options
 There is no special options page, you will need to configure your settings by directly editing the script itself.  
 The variables are all at the top, under the comment `set your desired values here.`  
